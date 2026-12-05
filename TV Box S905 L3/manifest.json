@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "channel": "stable",
+  "device": "S905L3",
+  "releaseTag": "s905l3-bootstrap",
+  "generatedAt": "2026-12-05T23:10:00Z",
+  "releaseNotes": "Manifesto inicial. Será substituído pelo Gerar-Manifesto.ps1 após adicionar e validar os APKs.",
+  "apps": []
+}
