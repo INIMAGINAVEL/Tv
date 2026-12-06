@@ -1,9 +1,88 @@
 {
-  "schemaVersion": 1,
-  "channel": "stable",
-  "device": "S905L3",
-  "releaseTag": "s905l3-bootstrap",
-  "generatedAt": "2026-12-05T23:10:00Z",
-  "releaseNotes": "Manifesto inicial. Será substituído pelo Gerar-Manifesto.ps1 após adicionar e validar os APKs.",
-  "apps": []
+    "schemaVersion":  1,
+    "channel":  "stable",
+    "device":  "S905L3",
+    "releaseTag":  "s905l3-v1.0.1",
+    "generatedAt":  "2026-12-06T01:16:54.9383868Z",
+    "releaseNotes":  "Atualização da TV Box S905 L3",
+    "apps":  [
+                 {
+                     "name":  "Elite TV",
+                     "packageName":  "com.elitep2p.app",
+                     "versionCode":  94,
+                     "versionName":  "0.9.75",
+                     "assets":  [
+                                    {
+                                        "fileName":  "S905L3_EliteTV_com.elitep2p.app-0.9.75.apk",
+                                        "url":  "https://github.com/INIMAGINAVEL/TV/releases/download/s905l3-v1.0.1/S905L3_EliteTV_com.elitep2p.app-0.9.75.apk",
+                                        "sha256":  "f38a867a0c224757215910293a5b7f16566f0ffd2e1981be05180d0cff93ef37"
+                                    }
+                                ]
+                 },
+                 {
+                     "name":  "Pluto TV",
+                     "packageName":  "tv.pluto.android",
+                     "versionCode":  520001043,
+                     "versionName":  "17.5.0",
+                     "assets":  [
+                                    {
+                                        "fileName":  "S905L3_PlutoTV_tv.pluto.android_17.5.0-520001043_2arch_1dpi_24lang_65de0696d554cf5f2d3c3df902e29f3c_apkmirror.com.apkm",
+                                        "url":  "https://github.com/INIMAGINAVEL/TV/releases/download/s905l3-v1.0.1/S905L3_PlutoTV_tv.pluto.android_17.5.0-520001043_2arch_1dpi_24lang_65de0696d554cf5f2d3c3df902e29f3c_apkmirror.com.apkm",
+                                        "sha256":  "b63c5b784586e130bd7afa88b78a855b0e7509955d4d3cdf6b76de6261dfa983"
+                                    }
+                                ]
+                 },
+                 {
+                     "name":  "Saikô",
+                     "packageName":  "com.google.jetstream",
+                     "versionCode":  12,
+                     "versionName":  "1.4.7",
+                     "assets":  [
+                                    {
+                                        "fileName":  "S905L3_SAIKO_saiko-tv-1.4.7.apk",
+                                        "url":  "https://github.com/INIMAGINAVEL/TV/releases/download/s905l3-v1.0.1/S905L3_SAIKO_saiko-tv-1.4.7.apk",
+                                        "sha256":  "8fa274018445aaaa001551e9e2c791e569b5863b8b2819e01dc33daaa47faf79"
+                                    }
+                                ]
+                 },
+                 {
+                     "name":  "VLC",
+                     "packageName":  "org.videolan.vlc",
+                     "versionCode":  13070205,
+                     "versionName":  "3.7.2",
+                     "assets":  [
+                                    {
+                                        "fileName":  "S905L3_VLC_VLC-Android-3.7.2-armeabi-v7a.apk",
+                                        "url":  "https://github.com/INIMAGINAVEL/TV/releases/download/s905l3-v1.0.1/S905L3_VLC_VLC-Android-3.7.2-armeabi-v7a.apk",
+                                        "sha256":  "ae0650e7d736f28c24295afd9260c0c37c1ab451aff98ec8962f7436fc625e41"
+                                    }
+                                ]
+                 },
+                 {
+                     "name":  "WeTV para Android TV",
+                     "packageName":  "com.tencent.qqlivei18n",
+                     "versionCode":  59151,
+                     "versionName":  "3.2.7.59151",
+                     "assets":  [
+                                    {
+                                        "fileName":  "S905L3_WeTV_com.tencent.qqlivei18n_3.2.7.59151-59151_1arch_1dpi_11lang_b9f8d63ed94ddfbdfbae8d4b72bdd81c_apkmirror.com.apkm",
+                                        "url":  "https://github.com/INIMAGINAVEL/TV/releases/download/s905l3-v1.0.1/S905L3_WeTV_com.tencent.qqlivei18n_3.2.7.59151-59151_1arch_1dpi_11lang_b9f8d63ed94ddfbdfbae8d4b72bdd81c_apkmirror.com.apkm",
+                                        "sha256":  "a672927909647992ad1f7de44a661d2e9cee4720033aaddde66c25f589ebbf95"
+                                    }
+                                ]
+                 },
+                 {
+                     "name":  "YouTube para Android TV",
+                     "packageName":  "com.google.android.youtube.tv",
+                     "versionCode":  803300320,
+                     "versionName":  "8.03.300",
+                     "assets":  [
+                                    {
+                                        "fileName":  "S905L3_YouTubeTV_YouTube-for-Android-TV-8.03.300.xapk",
+                                        "url":  "https://github.com/INIMAGINAVEL/TV/releases/download/s905l3-v1.0.1/S905L3_YouTubeTV_YouTube-for-Android-TV-8.03.300.xapk",
+                                        "sha256":  "cda670dd271db71d407112b50bf3b5fff1979340d386ae4b46def8982b971dc9"
+                                    }
+                                ]
+                 }
+             ]
 }
