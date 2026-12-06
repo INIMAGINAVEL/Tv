@@ -3,7 +3,7 @@
     "channel":  "stable",
     "device":  "S905L3",
     "releaseTag":  "s905l3-v1.0.1",
-    "generatedAt":  "2026-12-06T01:42:13.8045465Z",
+    "generatedAt":  "2026-12-06T02:13:06.5708240Z",
     "releaseNotes":  "Atualização da TV Box S905 L3",
     "apps":  [
                  {
@@ -52,9 +52,9 @@
                      "versionName":  "1.4.2",
                      "assets":  [
                                     {
-                                        "fileName":  "S905L3_TVBoxHub_TVBoxHub-1.4.2.apk",
-                                        "url":  "https://github.com/INIMAGINAVEL/TV/releases/download/s905l3-v1.0.1/S905L3_TVBoxHub_TVBoxHub-1.4.2.apk",
-                                        "sha256":  "1021f635fe8750f8e37ddac9e8f194238bf17fc8a280ea45dd12b4e5a9141b0a"
+                                        "fileName":  "S905L3_TVBoxHub_TVBoxHub-1.4.2-r2.apk",
+                                        "url":  "https://github.com/INIMAGINAVEL/TV/releases/download/s905l3-v1.0.1/S905L3_TVBoxHub_TVBoxHub-1.4.2-r2.apk",
+                                        "sha256":  "d5cc6bc169541066d254d171670b789df5efecb2627d3abe019ddd8c02240258"
                                     }
                                 ]
                  },
