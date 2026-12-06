@@ -3,7 +3,7 @@
     "channel":  "stable",
     "device":  "S905L3",
     "releaseTag":  "s905l3-v1.0.1",
-    "generatedAt":  "2026-12-06T01:16:54.9383868Z",
+    "generatedAt":  "2026-12-06T01:42:13.8045465Z",
     "releaseNotes":  "Atualização da TV Box S905 L3",
     "apps":  [
                  {
@@ -42,6 +42,19 @@
                                         "fileName":  "S905L3_SAIKO_saiko-tv-1.4.7.apk",
                                         "url":  "https://github.com/INIMAGINAVEL/TV/releases/download/s905l3-v1.0.1/S905L3_SAIKO_saiko-tv-1.4.7.apk",
                                         "sha256":  "8fa274018445aaaa001551e9e2c791e569b5863b8b2819e01dc33daaa47faf79"
+                                    }
+                                ]
+                 },
+                 {
+                     "name":  "TV Box Hub",
+                     "packageName":  "br.com.tvboxhub.launcher",
+                     "versionCode":  7,
+                     "versionName":  "1.4.2",
+                     "assets":  [
+                                    {
+                                        "fileName":  "S905L3_TVBoxHub_TVBoxHub-1.4.2.apk",
+                                        "url":  "https://github.com/INIMAGINAVEL/TV/releases/download/s905l3-v1.0.1/S905L3_TVBoxHub_TVBoxHub-1.4.2.apk",
+                                        "sha256":  "1021f635fe8750f8e37ddac9e8f194238bf17fc8a280ea45dd12b4e5a9141b0a"
                                     }
                                 ]
                  },
